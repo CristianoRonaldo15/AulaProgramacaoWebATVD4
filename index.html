@@ -1,0 +1,98 @@
+<!doctype html> 
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Plataforma para ONGs — missão, projetos, voluntariado e doações.">
+  <title>Conecta+ ONGs</title>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skiplink" href="#main">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Conecta Mais - Página inicial">Conecta+</a>
+
+      <nav class="main-nav" aria-label="Menu principal">
+        <ul id="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="toggle-theme" class="theme-toggle" aria-label="Alternar modo escuro">🌙</button>
+        <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Fortalecendo ONGs. Mobilizando pessoas.</h1>
+        <p>Conecta+ ajuda organizações a gerenciar projetos, captar recursos e engajar voluntários de forma transparente.</p>
+        <p>
+          <a class="btn" href="projetos.html">Ver projetos</a>
+          <a class="btn ghost" href="cadastro.html">Quero ajudar</a>
+        </p>
+      </div>
+      <div class="hero-media" role="img" aria-label="Voluntários compartilhando atividades">
+        <img src="assets/imagens/trabalho-voluntario.jpg" 
+             alt="Voluntários trabalhando em um projeto comunitário" 
+             loading="lazy">
+      </div>
+    </section>
+
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">Sobre a organização</h2>
+      <p>Missão: Promover inclusão social por meio de iniciativas comunitárias. Visão: Ser referência em transparência e impacto social.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Projetos</h3>
+          <p>Cadastro detalhado e indicadores de impacto para cada projeto.</p>
+        </article>
+        <article class="card">
+          <h3>Voluntariado</h3>
+          <p>Portal com oportunidades, histórico e certificados digitais.</p>
+        </article>
+        <article class="card">
+          <h3>Doações</h3>
+          <p>Campanhas, metas e prestação de contas em tempo real.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="impact">
+      <h2>Nossos números</h2>
+      <ul class="metrics">
+        <li><strong>1200+</strong> <span>Voluntários</span></li>
+        <li><strong>75</strong> <span>Projetos</span></li>
+        <li><strong>R$ 420.000</strong> <span>Captados</span></li>
+      </ul>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <address>
+        <p>Rua Exemplo, 123 — Bairro — Cidade/UF</p>
+        <p>Email: <a href="mailto:contato@conecta.org.br">contato@conecta.org.br</a></p>
+        <p>Telefone: <a href="tel:+5511999998888">+55 (11) 99999-8888</a></p>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Conecta+. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/spa.js"></script>
+</body>
+</html>

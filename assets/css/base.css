@@ -1,0 +1,154 @@
+/* === Design System === */
+
+/* 🎨 Paleta de cores */
+:root {
+  --color-primary: #0a4d68;
+  --color-primary-light: #2a94b8;
+  --color-secondary: #f4a261;
+  --color-accent: #e76f51;
+  --color-neutral-100: #f8f9fa;
+  --color-neutral-200: #e9ecef;
+  --color-neutral-700: #495057;
+  --color-neutral-900: #212529;
+
+  /* 🧱 Espaçamentos (modular scale) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /* 🔤 Tipografia */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.5rem;
+  --font-xl: 2rem;
+
+  --font-family: 'Inter', sans-serif;
+}
+
+/* Reset e base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-md);
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-900);
+  line-height: 1.6;
+}
+
+.erro-form {
+  display: block;
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.sucesso-form {
+  background: #4caf50;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 16px;
+  text-align: center;
+  font-weight: 500;
+  animation: fadeIn 0.4s ease-in;
+}
+
+.campo-erro {
+  border: 2px solid #d32f2f !important;
+  background-color: #ffeaea;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== HEADER ORIGINAL ===== */
+.site-header {
+  background: #0a6;
+  color: #fff;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+}
+.logo {
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+}
+.main-nav a:hover,
+.main-nav a:focus {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ===== BOTÕES DO HEADER ===== */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.theme-toggle {
+  background: none;
+  border: 2px solid #fff;
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+.theme-toggle:hover {
+  background: #fff;
+  color: #0a6;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+  .main-nav ul {
+    display: none;
+    flex-direction: column;
+    background: #0a6;
+    width: 100%;
+  }
+  .main-nav ul.active {
+    display: flex;
+  }
+  .menu-toggle {
+    background: #0a6;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    padding: 6px 10px;
+    cursor: pointer;
+  }
+  .theme-toggle {
+    font-size: 0.9rem;
+  }
+}
+
